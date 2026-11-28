@@ -1,0 +1,6 @@
+{
+  "name": "ParkirPro",
+  "description": "Simulator parkir kendaraan realistis dengan kontrol sentuh halus, mode multiplayer real-time, kustomisasi garasi & avatar, papan peringkat global, serta dukungan mode offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
